@@ -1,16 +1,14 @@
-## Hello World, I'm Alécio!! <img src=https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Earth.gif width="30">
+# Hello, I'm Alécio! 🌎
 
-### "Before labs and lectures, there was insight." 
+### DevOps Engineer with 5 years of experience building and supporting cloud infrastructure.
 
-- 📍  Living in Guaratinguetá-SP
-- 💻 I have a degree in bachelor in computer science at UNESP
-- 💓 Lover of Technology and Coding
-- 👩‍💻 DevOps Engineer | SRE | Cloud Engineer | Observability
-- 🌱 Continuing to learn Cloud Engineering, Linux, Observability and Infrastructure as a code
+- 📍 Based in Guaratinguetá, São Paulo, Brazil
+- 🎓 Bachelor's degree in Computer Science from UNESP
+- 👨‍💻 Working across DevOps, SRE, cloud engineering, and observability
+- 🛠️ Interested in automation, reliable systems, and Infrastructure as Code
+- 🌱 Always learning and sharing knowledge
 
- ## Languages and Tools:
-[![Aleicofrjr GitHub stats](https://github-readme-stats.vercel.app/api?username=aleciofrjr)](https://github.com/hellenmas/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=aleciofrjr&layout=compact)](https://github.com/aleciofrjr/github-readme-stats)
+## Languages and Tools
 
 <code><img height="20" src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"></code>
 <code><img height="20" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"></code>
@@ -20,6 +18,7 @@
 <code><img height="20" src="https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white"></code>
 <code><img height="20" src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E"></code>
 
+<code><img height="20" src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white"></code>
 <code><img height="20" src="https://img.shields.io/badge/json-5E5C5C?style=for-the-badge&logo=json&logoColor=white"></code>
 <code><img height="20" src="https://img.shields.io/badge/GitLab-330F63?style=for-the-badge&logo=gitlab&logoColor=white"></code>
 <code><img height="20" src="https://img.shields.io/badge/Ansible-000000?style=for-the-badge&logo=ansible&logoColor=white"></code>
@@ -30,13 +29,7 @@
 <code><img height="20" src="https://img.shields.io/badge/datadog-%23632CA6.svg?style=for-the-badge&logo=datadog&logoColor=white"></code>
 <code><img height="20" src="https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white"></code>
 
-#### Always ready to learn and share knowledge
+## Get in touch
 
-- Thanks for visiting. 
- 
-- Enjoy it!! 🤖
-  
-#### Reach me out 👇🏼
-
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/al%C3%A9cio-j%C3%BAnior-a03541b6/)](https://www.linkedin.com/in/al%C3%A9cio-j%C3%BAnior-a03541b6/)  [![Gmail Badge](https://img.shields.io/badge/-aleciofrjr@gmail.com-6633cc?style=flat-square&logo=Gmail&logoColor=white&link=mailto:aleciofrjr@gmail.com)](mailto:aleciofrjr@gmail.com)
-  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/al%C3%A9cio-j%C3%BAnior-a03541b6/)
+[![aleciofrjr@gmail.com](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:aleciofrjr@gmail.com)
